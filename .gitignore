@@ -1,0 +1,3 @@
+# Project exclude paths
+/parts-inventory-service/target/
+/vehicle-service-management-template/target/
